@@ -54,6 +54,8 @@ Home is your launch pad. From here you can:
 - See any other **Active Programs** you're running, collapsed below the
   current one, so you can switch between multiple programs (e.g. alternating
   a strength block with a conditioning block) without losing track of either.
+  Swipe one of them right to **Set as Current**, or left to **Deactivate** it,
+  without opening the Workouts tab.
 
 ## Starting a Workout
 
@@ -84,7 +86,9 @@ set you log:
   keys, a decimal point (only where relevant, e.g. disabled for reps), and a
   dedicated +/- stepper sized per muscle group (see [Settings](#settings)) so
   you can nudge a value without touching the keyboard. A **Next** button
-  jumps you straight to the following field.
+  jumps you straight to the following field, scrolling it into view. For
+  dumbbell exercises, log the weight of **one** dumbbell (pressing two 50 lb
+  dumbbells, log 50); Onus counts both hands toward volume automatically.
 - **Previous** — the weight and reps you logged for that exact set last time,
   shown right next to the input so progressive overload is a glance away.
 - A **Complete** checkmark per set — tap it to log the set (and trigger the
@@ -93,7 +97,8 @@ set you log:
   finished first — see below).
 
 You can add or remove exercises and sets mid-workout, and a running
-**elapsed time** is always visible in the toolbar. When you're done,
+**elapsed time** is always visible in the toolbar. To check your form, choose
+**View Instructions** from an exercise card's ⋯ menu. When you're done,
 **Finish Workout** saves it to your history; **Discard Workout** throws it
 away.
 
@@ -201,7 +206,7 @@ The **Workouts** tab has two sub-tabs:
   Push/Pull/Legs split or an Upper/Lower split). Mark a program **Active** to
   make it available to quick-start, and mark one **Current** to feature it on
   Home. Onus ships with several preloaded programs; you can choose which
-  ones appear in your library from **Settings → Programs → Preloaded
+  ones appear in your library from **Settings → Data → Preloaded
   Programs**.
 - **Workouts** — individual workout templates (e.g. "Push Day"), each a list
   of exercises with planned sets, target reps, target weight, and a rest
@@ -213,7 +218,8 @@ pair exercises into supersets, turn a workout into a circuit, adjust targets,
 or delete what you no longer need. When adding workouts to a program, the
 confirm button shows how many you've selected (e.g. **Add (3)**). If you try
 to close an editor with unsaved edits, Onus asks whether to **Discard
-Changes** or **Keep Editing**.
+Changes** or **Keep Editing**. While editing a workout, **View Instructions**
+in an exercise card's ⋯ menu looks up its form.
 
 **Copying.** To start from something you already have, tap the add button on
 either sub-tab and choose **Copy Existing**, then pick the program or workout
@@ -246,9 +252,17 @@ any number of secondary muscles, and equipment type — useful for movements
 not in the built-in catalog or gym equipment that's a little different from
 the standard. Secondary muscles appear in brackets after the primary one,
 e.g. "Chest (Triceps, Shoulders)". Filters and progress use the primary
-muscle. To change or remove a custom exercise later, swipe left on it in the
-library and tap **Edit** or **Delete**. When adding exercises to a workout,
-you can multi-select several at once instead of adding them one at a time.
+muscle. A custom dumbbell exercise has a **Uses One Dumbbell** toggle for
+movements where a single dumbbell is the whole load (like a goblet squat), so
+its volume isn't doubled.
+
+To change a custom exercise later, swipe left on it in the library and tap
+**Edit**. Tap **Archive** to retire one: it leaves the library and exercise
+pickers, but your history, Progress graphs, and any workout that uses it keep
+it. **Settings → Exercises → Custom Exercises** lists all of your own
+exercises, with an **Archived** tab where you can swipe to **Unarchive** one.
+When adding exercises to a workout, you can multi-select several at once
+instead of adding them one at a time.
 
 ## History
 
@@ -256,10 +270,20 @@ Every completed workout is logged with:
 
 - A **weekly summary** — workouts completed, total volume, and average
   duration for the current week.
+- A **muscle map** — a front and back anatomical figure with each muscle you
+  worked shaded from less to more, for the past week and for each workout.
+  **Show Details** breaks it down by muscle.
 - A chronologically grouped list of past sessions.
 - A **detail view** per session: duration, total volume, exercise count, and
   (if you use the Watch) average heart rate and calories burned, followed by
   a full set-by-set breakdown with PR badges.
+
+**Fixing a past workout.** Open a workout from History and tap **Edit** to
+correct weights and reps, add or delete sets, or add or remove exercises.
+Each set shows what was originally logged. Personal records, volume, Progress
+graphs, and the muscle map update to match, including the PRs of later
+workouts. Editing isn't available while a workout is in progress, and the
+workout's Apple Health entry is left as it was.
 
 History has a **Progress** sub-view alongside the chronological list — see
 [Progress Graphs](#progress-graphs) below. You can also set a **Start Date**
@@ -327,30 +351,33 @@ and finished entirely from the wrist, even without the iPhone nearby.
 
 Onus is tuned to how you train:
 
-- **Appearance** — light, dark, or system.
-- **Exercises** — default source for the exercise library's form-lookup
-  shortcut (YouTube, etc.), and access to the [Exercise Library](#exercise-library).
+- **Appearance** — light, dark, or system, and the **Body Map** figure (Male
+  or Female) for the muscle map. Until you pick one, Onus follows the sex in
+  Apple Health.
+- **Exercises** — the Instructions Source for form lookups (YouTube, etc.),
+  the [Exercise Library](#exercise-library), and your Custom Exercises.
+- **Weight** — pounds or kilograms (switching doesn't touch your stored data,
+  only how it's displayed), and **Previous Set**: show your last performance
+  for the _same workout_ only, or for _any workout_ that used the same
+  exercise.
+- **Weight Increment** — the +/- step for Lower Body, Upper Body, and
+  Isolation movements. Each has a **General** step, plus optional **Equipment
+  Overrides** (e.g. Lower Body steps by 10 lb but dumbbells by 5), so the
+  quick-adjust buttons match how you actually load a bar or pick a dumbbell.
+  These apply to the −/+ buttons on iPhone and to the −/+ buttons and Digital
+  Crown on Apple Watch, including mid-workout.
 - **Rest Timer** — Default Duration, Increment (how much the −/+ timer
   buttons and circuit settings change by: 5, 10, 15, 30, or 60 seconds), and
   completion Sound.
-- **Previous Set** — show your last performance for the _same workout_ only,
-  or for _any workout_ that used the same exercise.
-- **Weight** — pounds or kilograms (switching doesn't touch your stored data,
-  only how it's displayed), and whether dumbbell sets log the weight of
-  _one_ dumbbell (Onus doubles it for volume) or the _combined_ weight of
-  both.
-- **Weight Increment** — separate +/- step sizes for lower body, upper body,
-  and isolation movements, so the quick-adjust buttons match how you actually
-  load a bar or pick a dumbbell.
-- **Programs** — choose which preloaded programs appear in your library.
 - **History** — a Start Date cutoff for History and Progress, plus default
   metric, date range, and trend-line settings for new [Progress
   Graphs](#progress-graphs).
-- **Import/Export Data** — see below.
+- **Data** — choose which Preloaded Programs appear in your library, and
+  Import/Export Data (see below).
 
 ## Data Export, Import & iCloud Backup
 
-From Settings you can:
+From **Settings → Data → Import/Export Data** you can:
 
 - **Export Workout History** as a CSV — every completed set across every
   session, ready for a spreadsheet.
@@ -377,7 +404,9 @@ Workouts tracked with the Apple Watch are saved by the Watch with measured
 heart rate and calories. Workouts logged from iPhone alone are saved by the
 iPhone with estimated calories. A workout is never saved twice when you use
 both devices. Strength workouts are saved as Traditional Strength Training,
-and circuit workouts as High Intensity Interval Training. This is all
+and circuit workouts as High Intensity Interval Training, each under its
+Onus name (e.g. "Push Day"). Workouts under 2 minutes or with nothing logged
+aren't saved to Health. This is all
 handled by Apple's HealthKit framework
 directly on your device — see the [Privacy Policy](PRIVACY_POLICY.md) for
 details.

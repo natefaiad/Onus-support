@@ -1,6 +1,6 @@
 # Privacy Policy for Onus
 
-_Last updated: 2026-08-25_
+_Last updated: 2026-11-04_
 
 Onus ("the app") is a workout tracking app for iPhone and Apple Watch. This
 policy describes what data the app accesses and how it is used.
@@ -39,8 +39,8 @@ your own paired devices — it does not pass through any external server.
 Onus automatically saves a private, compressed backup of your programs,
 workouts, and history to your iCloud Drive after you finish a workout and
 periodically while the app is running. You can also trigger a backup or
-restore from a previous one manually from **Settings → Import/Export Data →
-iCloud Backup**.
+restore from a previous one manually from **Settings → Data → Import/Export
+Data → iCloud Backup**.
 
 This backup is written to your own private iCloud account using Apple's
 iCloud APIs — it is never sent to a server operated by us, and no one else
@@ -59,6 +59,8 @@ With your permission, Onus reads the following from Apple Health:
 - Body mass (used only to estimate calories burned when the Watch doesn't
   supply a measured value; this estimate is clearly labeled "Estimated" in
   the app)
+- Biological sex (used only to choose the male or female figure on the muscle
+  map; you can change it in **Settings → Appearance → Body Map**)
 
 With your permission, Onus writes completed workouts to Apple Health so they
 appear alongside your other activity data.
@@ -79,9 +81,10 @@ iPhone.
 
 ## Third-Party Links
 
-The exercise library includes optional links to watch a form-tutorial video
-for a given exercise. Tapping one opens an in-app browser (not a web view we
-control) to a third-party site of your choosing:
+The exercise library, and the View Instructions option on exercises in a
+workout, include optional links to watch a form-tutorial video for a given
+exercise. Tapping one opens an in-app browser (not a web view we control) to
+a third-party site of your choosing:
 
 - YouTube
 - muscleandstrength.com
