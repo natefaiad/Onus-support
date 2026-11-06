@@ -1,6 +1,6 @@
 # Privacy Policy for Onus
 
-_Last updated: 2026-11-04_
+_Last updated: 2026-11-06_
 
 Onus ("the app") is a workout tracking app for iPhone and Apple Watch. This
 policy describes what data the app accesses and how it is used.
@@ -24,8 +24,9 @@ below, or iCloud device backups enabled at the iOS level).
 
 Onus also stores a small number of app preferences (e.g. your chosen weight
 unit, appearance setting, and rest-timer defaults) locally using
-`UserDefaults`, Apple's standard on-device settings storage. These are never
-transmitted anywhere.
+`UserDefaults`, Apple's standard on-device settings storage. If iCloud is
+available, these preferences are included in your iCloud backup (see below) so
+they can be restored. They are not sent anywhere else.
 
 ## Apple Watch Sync
 
@@ -37,18 +38,21 @@ your own paired devices — it does not pass through any external server.
 ## iCloud Backup
 
 Onus automatically saves a private, compressed backup of your programs,
-workouts, and history to your iCloud Drive after you finish a workout and
-periodically while the app is running. You can also trigger a backup or
-restore from a previous one manually from **Settings → Data → Import/Export
-Data → iCloud Backup**.
+workouts, history, and settings to your iCloud Drive within seconds of
+finishing, editing, or deleting a workout, within about a minute of other
+changes, and when you leave the app. It keeps your newest 3 backups, plus one
+from each of the last 7 days and each of the last 4 weeks. You can also trigger
+a backup or restore from a previous one manually from **Settings → Data →
+Import/Export Data → iCloud Backup**.
 
 This backup is written to your own private iCloud account using Apple's
 iCloud APIs — it is never sent to a server operated by us, and no one else
 (including us) can access it. It is governed by Apple's iCloud terms and your
 device's iCloud storage. You can turn off iCloud for Onus, or delete any
 backup, at any time in **Settings → [your name] → iCloud → Apps Using
-iCloud** on your iPhone. Restoring from a backup only adds data — it never
-deletes anything already on your device.
+iCloud** on your iPhone. Restoring from a backup replaces your current settings
+and anything also in the backup with the saved versions. Anything that isn't in
+the backup stays on your device.
 
 ## HealthKit
 
@@ -66,9 +70,12 @@ With your permission, Onus writes completed workouts to Apple Health so they
 appear alongside your other activity data.
 
 You can review or revoke Onus's Health access at any time in
-**Settings → Privacy & Security → Health → Onus** on your iPhone. Health data
-is managed entirely by Apple's HealthKit framework and is never sent to us or
-any third party — it stays within Apple's Health ecosystem on your device.
+**Settings → Privacy & Security → Health → Onus** on your iPhone. Onus keeps
+each workout's average heart rate and active calories with that workout's
+history on your device, and includes them in your iCloud backup if you use one.
+This information stays in your own device and private iCloud storage, and is
+never sent to us, shared with any third party, or stored in any public or
+shared database.
 
 ## Notifications
 

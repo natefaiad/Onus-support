@@ -49,8 +49,11 @@ own tab (see [Exercise Library](#exercise-library)).
 Home is your launch pad. From here you can:
 
 - See your **Current Program** front and center, with its workouts listed
-  underneath — tap any workout to quick-start it pre-filled with its planned
-  exercises and sets.
+  underneath — tap a workout's play button to quick-start it pre-filled with
+  its planned exercises and sets.
+- See what's up in each program: the workout that follows your most recent one
+  is tagged **Next**, and the others show how long ago you last did them
+  ("Today", "1d", "2d", and so on).
 - See any other **Active Programs** you're running, collapsed below the
   current one, so you can switch between multiple programs (e.g. alternating
   a strength block with a conditioning block) without losing track of either.
@@ -97,7 +100,9 @@ set you log:
   finished first — see below).
 
 You can add or remove exercises and sets mid-workout, and a running
-**elapsed time** is always visible in the toolbar. To check your form, choose
+**elapsed time** is always visible in the toolbar. **Replace Exercise** opens
+the exercise picker filtered to that exercise's muscle group; tap the chip
+again or **All** to see every exercise. To check your form, choose
 **View Instructions** from an exercise card's ⋯ menu. When you're done,
 **Finish Workout** saves it to your history; **Discard Workout** throws it
 away.
@@ -107,10 +112,11 @@ bottom of the screen keeps showing the workout name, the exercise and set
 you're on, and any running timer. Tap it to jump back in.
 
 If a workout was started from a template and you changed the plan on the fly
-(added/removed an exercise or set, changed a target), Onus shows a **Template
-Changes** review after you finish, listing what changed by exercise so you
-can accept the changes into the template or reject them and keep the
-template as-is.
+(added/removed an exercise or set, changed a target), the workout's summary
+shows an **Update Template** button above its stats. Tap it to open the
+**Template Changes** review, which lists what changed by exercise so you can
+accept the changes into the template or reject them and keep the template
+as-is.
 
 ## Supersets
 
@@ -192,10 +198,10 @@ sound when it ends.
 
 Onus automatically detects when a completed set is a new personal record for
 that exercise and celebrates it with an on-screen trophy animation. PR sets
-are marked with a trophy badge everywhere they appear — the active workout,
-workout summaries, history, and [Progress Graphs](#progress-graphs) (where
-PR points are drawn larger and in a distinct color) — so your best lifts are
-always easy to spot. Sets logged during a [circuit](#circuit-workouts) aren't
+stand out in the active workout (with a trophy), in workout summaries (a gold
+tile counts the workout's PRs, and each PR set has a gold number and a PR
+tag), and in [Progress Graphs](#progress-graphs) (where PR points are drawn
+larger and in a distinct color) — so your best lifts are always easy to spot. Sets logged during a [circuit](#circuit-workouts) aren't
 counted as PRs.
 
 ## Workouts & Programs
@@ -205,9 +211,12 @@ The **Workouts** tab has two sub-tabs:
 - **Programs** — a program groups related workouts together (e.g. a
   Push/Pull/Legs split or an Upper/Lower split). Mark a program **Active** to
   make it available to quick-start, and mark one **Current** to feature it on
-  Home. Onus ships with several preloaded programs; you can choose which
-  ones appear in your library from **Settings → Data → Preloaded
-  Programs**.
+  Home. You can also swipe a program right to **Set as Current** (which
+  activates it if needed) or left to **Deactivate** it; the current program
+  doesn't swipe. Once a program isn't active, swipe it left to **Hide** a
+  preloaded one or **Delete** a custom one. Onus ships with several preloaded
+  programs; you can choose which ones appear in your library from **Settings →
+  Data → Preloaded Programs**.
 - **Workouts** — individual workout templates (e.g. "Push Day"), each a list
   of exercises with planned sets, target reps, target weight, and a rest
   timer duration per exercise. Workouts can belong to one or more programs,
@@ -274,12 +283,13 @@ Every completed workout is logged with:
   worked shaded from less to more, for the past week and for each workout.
   **Show Details** breaks it down by muscle.
 - A chronologically grouped list of past sessions.
-- A **detail view** per session: duration, total volume, exercise count, and
-  (if you use the Watch) average heart rate and calories burned, followed by
-  a full set-by-set breakdown with PR badges.
+- A **detail view** per session: the workout's name, program, start and finish
+  times, and duration at the top, then total volume, calories, average heart
+  rate (if you use the Watch), and the number of PRs, followed by the muscle
+  map and a full set-by-set breakdown with PR sets marked.
 
-**Fixing a past workout.** Open a workout from History and tap **Edit** to
-correct weights and reps, add or delete sets, or add or remove exercises.
+**Fixing a past workout.** Open a workout from History and tap **Edit**, beside
+the Exercises list, to correct weights and reps, add or delete sets, or add or remove exercises.
 Each set shows what was originally logged. Personal records, volume, Progress
 graphs, and the muscle map update to match, including the PRs of later
 workouts. Editing isn't available while a workout is in progress, and the
@@ -310,7 +320,9 @@ Onus runs as a standalone Apple Watch app — workouts can be started, logged,
 and finished entirely from the wrist, even without the iPhone nearby.
 
 - **Home** on the Watch mirrors your active programs and workouts from the
-  phone, so you can quick-start the same way you would on iPhone.
+  phone, so you can quick-start the same way you would on iPhone. As on iPhone,
+  the workout that follows your most recent one is tagged **Next**, and the
+  others show how long ago you last did them.
 - **Active workout** shows the current exercise, a segmented progress bar for
   its sets (teal for done, pulsing for the current set, red for skipped), and
   **REPS** and **LB/KG** rows with −/+ buttons. Reps change by 1 and weight by
@@ -387,12 +399,18 @@ From **Settings → Data → Import/Export Data** you can:
 - **Import Programs & Workouts** from a file someone shared with you the same
   way — you'll see a preview before anything is added.
 - **iCloud Backup** — Onus automatically saves a private snapshot of all
-  your data (programs, workouts, and history) to your own iCloud Drive after
-  workouts and when you leave the app, so it can be recovered if you lose
-  or replace your device. You can also back up or restore manually; restoring
-  only adds data and never deletes anything already on your device. See the
-  [Privacy Policy](PRIVACY_POLICY.md) for details on what this backup
-  contains and where it goes.
+  your data (programs, workouts, history, and settings) to your own iCloud
+  Drive, so it can be recovered if you lose or replace your device. A finished,
+  edited, or deleted workout is backed up within seconds, other changes within
+  about a minute, and anything still waiting when you leave the app. Onus keeps
+  your newest 3 backups, plus one from each of the last 7 days and each of the
+  last 4 weeks. You can also back up or restore manually. Restoring replaces
+  your current settings and anything also in the backup with the saved
+  versions; anything that isn't in the backup stays on your device. If iCloud
+  Drive isn't available, this screen tells you backups are off. If you
+  reinstall Onus, or it ever has to reset the data on your iPhone, it offers to
+  restore your latest backup. See the [Privacy Policy](PRIVACY_POLICY.md) for
+  details on what this backup contains and where it goes.
 
 ## Apple Health Integration
 
