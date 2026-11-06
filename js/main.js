@@ -71,6 +71,10 @@
       label: "Active Session Summary",
     },
     {
+      file: "05_active_session_(circuit)_summary",
+      label: "Active Session Summary",
+    },
+    {
       file: "06_active_session_(standard)_rest_timer",
       label: "Active Session Rest Timer",
     },
