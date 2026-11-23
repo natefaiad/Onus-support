@@ -94,12 +94,9 @@
       <!-- ============================= HEADER / HERO ============================= -->
       <section class="hero">
         <div class="wrap hero-inner">
-          <img
-            class="app-icon"
-            src="Branding/icon-1024x1024.png"
-            alt="Onus app icon"
-          />
-          <h1>Onus</h1>
+          <h1 class="hero-banner">
+            <img src="Branding/BannerLogo-Transparent.png" alt="Onus" />
+          </h1>
           <p class="tagline">
             A straightforward workout tracker for iPhone and Apple Watch — build
             programs, log sets in real time, and watch your progress and
@@ -109,7 +106,7 @@
             <span class="pill">No account required</span>
             <span class="pill">No ads</span>
             <span class="pill">Your data stays on your device</span>
-            <span class="pill">Standalone Apple Watch app</span>
+            <span class="pill">Log from your Apple Watch, no iPhone needed</span>
           </div>
           <div class="hero-actions">
             <a
@@ -119,9 +116,6 @@
             >
             <a class="btn btn-ghost" href="guide.html">Read the User Guide</a>
             <a class="btn btn-ghost" href="#faq">Get Help</a>
-          </div>
-          <div class="hero-banner">
-            <img src="Branding/BannerLogo.png" alt="Onus logo banner" />
           </div>
         </div>
       </section>
@@ -133,8 +127,8 @@
             <span class="eyebrow">Take a look</span>
             <h2>Screenshots</h2>
             <p>
-              Onus on iPhone, in both Light and Dark mode, and the standalone
-              Apple Watch app. Tap any screenshot to zoom in.
+              Onus on iPhone, in both Light and Dark mode, and on Apple Watch.
+              Tap any screenshot to zoom in.
             </p>
           </div>
 
@@ -168,7 +162,8 @@
             <div class="shot-group-head">
               <h3>Apple Watch</h3>
               <span class="platform-note"
-                >Onus runs as a standalone watchOS app</span
+                >Log a whole workout from your wrist; set up programs on
+                iPhone</span
               >
             </div>
             <div class="gallery" data-watch-gallery></div>
@@ -202,9 +197,20 @@
               <div class="feature-icon">🗂️</div>
               <h3>Programs &amp; workouts</h3>
               <p>
-                Group related workouts into programs (like a Push/Pull/Legs
-                split), mark one Current to feature it on Home, and copy any
-                program or workout as a starting point for a new one.
+                Start from one of 17 preloaded programs, from first-time and
+                bodyweight-only plans to full-gym splits, or build your own.
+                Mark one Current to feature it on Home, and copy any program
+                or workout as a starting point for a new one.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <h3>A program that fits you</h3>
+              <p>
+                Answer a few optional questions and Onus recommends programs
+                for your experience, goal, schedule, and equipment, then
+                suggests starting weights you can review before anything
+                changes. Update your answers anytime in Settings.
               </p>
             </div>
             <div class="feature-card">
@@ -251,10 +257,20 @@
               </p>
             </div>
             <div class="feature-card">
+              <div class="feature-icon">📊</div>
+              <h3>Suggestions</h3>
+              <p>
+                Onus reads your recent sessions and suggests your next weight,
+                reps, or sets, with rep ranges for double progression. Swipe
+                to accept or dismiss; nothing changes unless you pick it.
+              </p>
+            </div>
+            <div class="feature-card">
               <div class="feature-icon">📚</div>
               <h3>Exercise library</h3>
               <p>
-                A full built-in catalog filterable by muscle group and
+                A full built-in catalog with barbell, dumbbell, machine,
+                bodyweight, and Olympic lifts, filterable by muscle group and
                 equipment, plus custom exercises with primary and secondary
                 muscles that you can edit or archive, and in-app form-video
                 lookups from the library or mid-workout.
@@ -262,10 +278,11 @@
             </div>
             <div class="feature-card">
               <div class="feature-icon">📅</div>
-              <h3>History &amp; weekly summary</h3>
+              <h3>History &amp; 10-day summary</h3>
               <p>
-                Every completed session logged in detail, with a weekly rollup
-                of workouts, volume, and average duration. Logged something
+                Every completed session logged in detail, with a rollup of
+                your last 10 days' workouts, volume, and average duration, and
+                a muscle map that fades as each muscle rests. Logged something
                 wrong? Edit any past workout.
               </p>
             </div>
@@ -279,20 +296,31 @@
             </div>
             <div class="feature-card">
               <div class="feature-icon">⌚</div>
-              <h3>Standalone Apple Watch app</h3>
+              <h3>Apple Watch app</h3>
               <p>
-                Start, log, and finish an entire workout from your wrist, with
-                Digital Crown input and live heart rate. Or use iPhone and Watch
-                together and they stay in sync.
+                Start, log, and finish a whole workout from your wrist, no
+                iPhone needed nearby, with Digital Crown input and live heart
+                rate. Programs are set up on iPhone, and when you use both
+                together they stay in sync.
               </p>
             </div>
             <div class="feature-card">
               <div class="feature-icon">⚙️</div>
               <h3>Tuned to how you train</h3>
               <p>
-                Pounds or kilograms, weight increments by body area with
-                per-equipment overrides, and configurable rest timer defaults
-                and previous-set behavior.
+                Pounds or kilograms (with a decimal comma where your region
+                uses one), weight increments by body area with per-equipment
+                overrides, and configurable rest timer defaults and
+                previous-set behavior.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">♿</div>
+              <h3>Accessible</h3>
+              <p>
+                Works with VoiceOver, larger text sizes, Increase Contrast,
+                Reduce Motion, and Differentiate Without Color, on iPhone and
+                Apple Watch.
               </p>
             </div>
             <div class="feature-card">
@@ -300,7 +328,8 @@
               <h3>Export, import &amp; iCloud backup</h3>
               <p>
                 Export history as CSV, share programs as JSON, and let Onus back
-                itself up automatically to your own private iCloud.
+                itself up automatically to your own private iCloud, with
+                older backups to fall back on.
               </p>
             </div>
             <div class="feature-card">
@@ -367,10 +396,21 @@
               <div class="faq-body">
                 <p>
                   Onus includes a 14-day free trial. After the trial ends, a
-                  one-time in-app purchase of $19.99 USD unlocks the full app
-                  permanently — no subscription and no recurring charges. If
-                  the trial ends during a workout, you can still finish it on
-                  iPhone and Apple Watch; the unlock screen appears afterwards.
+                  one-time in-app purchase ($19.99 in the US; the App Store
+                  shows the price in your currency) unlocks the full app
+                  permanently — no subscription and no recurring charges. The
+                  last setup screen states these terms before your trial
+                  starts, and <strong>Settings → Purchase</strong> shows how
+                  many days are left and lets you unlock early. If the trial
+                  ends during a workout, you can still finish it on iPhone and
+                  Apple Watch; the unlock screen appears afterwards.
+                </p>
+                <p>
+                  If Ask to Buy is on for your account, the purchase shows
+                  "Waiting for approval" until it's approved, and Onus unlocks
+                  as soon as it is. If a purchase is refunded, Onus locks
+                  again, though never in the middle of a workout: the workout
+                  in progress always finishes first.
                 </p>
                 <p>
                   Since Onus doesn't use an account, your purchase is tied to
@@ -426,6 +466,15 @@
                   device.
                 </p>
                 <p>
+                  If a restore fails, Onus tells you why: the backup came from
+                  a newer version of Onus (update Onus from the App Store), it
+                  couldn't be read, or it couldn't be downloaded from iCloud
+                  (check that you're online and signed in to iCloud). When
+                  Onus offers your backup after a reinstall, tap
+                  <strong>Try an Older Backup</strong> to step back to the
+                  previous one if the newest won't restore.
+                </p>
+                <p>
                   You can also export your workout history as a CSV, or export
                   programs and workouts as a JSON file to share or re-import
                   elsewhere, from the same Settings screen.
@@ -456,7 +505,10 @@
                   <strong
                     >Settings → [your name] → iCloud → Apps Using iCloud</strong
                   >
-                  on your iPhone.
+                  on your iPhone. Apart from backups, the only thing deleting the app leaves behind
+                  is the date your free trial started, kept in your device's
+                  Keychain so reinstalling doesn't restart the trial; it
+                  contains no personal information.
                 </p>
               </div>
             </details>
@@ -482,6 +534,75 @@
                   program in the Workouts tab and mark it Active to make it
                   available to quick-start, or swipe it right there to set it
                   as your Current program, which also makes it Active.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                How do I change my training questions or starting weights?<svg
+                  class="chev"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="faq-body">
+                <p>
+                  Go to <strong>Settings → Personalization → Training Profile</strong>
+                  (or tap <strong>Personalize Your Weights</strong> on Home,
+                  shown if you skipped the questions until you've logged a few
+                  workouts). After you update your answers, Onus shows the new
+                  starting weights it suggests for your current preloaded
+                  program next to the ones you have now, and nothing changes
+                  until you tap <strong>Use These Weights</strong>.
+                  <strong>Cancel</strong> leaves without saving, and Onus asks
+                  before discarding answers you've changed. Weights you've changed
+                  yourself are kept unless you choose to update them too, and
+                  custom programs are never changed. The questions are
+                  optional, and your answers stay on your device (see the
+                  <a href="privacy.html">Privacy Policy</a>).
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                How do Suggestions work, and why don't I see any?<svg
+                  class="chev"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="faq-body">
+                <p>
+                  After a workout, Onus looks at your recent sessions of each
+                  exercise and, when the pattern is clear, suggests your next
+                  weight, reps, or sets. Suggestions start once you've logged
+                  an exercise twice, and only appear for workouts started from
+                  a template. Look for them in <strong>Update Template</strong>
+                  on a workout's summary, or the
+                  <strong>View N Suggestions</strong> button on your current
+                  program's workouts on Home, in the program editor, and in the
+                  workout editor.
+                </p>
+                <p>
+                  If you never see any, check that
+                  <strong>Settings → Personalization → Suggestions</strong> is on. A suggestion
+                  you dismiss stays hidden until you've logged two more
+                  sessions of that exercise. See the
+                  <a href="guide.html#suggestions">User Guide</a> for details.
                 </p>
               </div>
             </details>
@@ -531,7 +652,7 @@
                 <p>
                   Yes. Start on either device and the other joins
                   automatically whenever they're in range. Sets, timers, and
-                  your Watch's live heart rate and calories stay in sync on
+                  your Apple Watch's live heart rate and calories stay in sync on
                   both. Finishing or discarding on one device ends the workout
                   on both, and it's saved to Apple Health only once.
                 </p>
@@ -539,6 +660,13 @@
                   Only one workout can be in progress at a time, so starting
                   again from the other device joins the current workout rather
                   than replacing it.
+                </p>
+                <p>
+                  The Watch can also run a whole workout on its own, without
+                  your iPhone nearby. It uses the programs you've set up and
+                  marked Active on iPhone, and the finished workout syncs back
+                  to iPhone when they're in range again. A workout with no
+                  exercises yet shows a reminder to add exercises on iPhone.
                 </p>
               </div>
             </details>
@@ -700,11 +828,76 @@
               </summary>
               <div class="faq-body">
                 <p>
-                  The Exercise Library's lookup menu opens an in-app browser to
+                  The Exercise Library's lookup menu, and
+                  <strong>View Instructions</strong> in an exercise's ⋯ menu,
+                  open an in-app browser to
                   YouTube, muscleandstrength.com, musclewiki.com, or the
                   free-exercise-db project, depending on which you choose. These
                   are third-party sites subject to their own privacy policies —
                   see our <a href="privacy.html">Privacy Policy</a> for details.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Rest timer alerts don't sound, or workouts aren't in Apple
+                Health — why?<svg
+                  class="chev"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="faq-body">
+                <p>
+                  Notifications or saving workouts to Apple Health are probably
+                  turned off for Onus. When either is off, Onus shows a
+                  <strong>Permissions</strong> section in its Settings tab that
+                  explains what isn't working, with
+                  <strong>Turn On Notifications</strong> or
+                  <strong>Turn On Apple Health</strong> to open the right place
+                  in the Settings app. For Apple Health, turn on saving
+                  workouts under Health in Onus's settings.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Onus says it couldn't load my data — what now?<svg
+                  class="chev"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="faq-body">
+                <p>
+                  If your iPhone hasn't been unlocked since it restarted, Onus
+                  shows <strong>Unlock to Continue</strong> and opens your
+                  workouts as soon as you unlock it.
+                </p>
+                <p>
+                  If the data saved on your iPhone can't be opened, Onus sets
+                  it aside on the device instead of erasing it, starts fresh,
+                  and offers to restore your latest iCloud backup. If even
+                  that fails, usually because the device is low on space, you
+                  see <strong>Onus couldn't load your data</strong>: free up
+                  some space and tap <strong>Try Again</strong>. As a last
+                  resort, <strong>Reset App Data</strong> (which asks first)
+                  sets the data aside and starts over, then offers your
+                  latest backup. Your iCloud backups aren't touched.
                 </p>
               </div>
             </details>

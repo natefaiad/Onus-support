@@ -1,6 +1,6 @@
 # Privacy Policy for Onus
 
-_Last updated: 2026-11-06_
+_Last updated: 2026-11-20_
 
 Onus ("the app") is a workout tracking app for iPhone and Apple Watch. This
 policy describes what data the app accesses and how it is used.
@@ -20,7 +20,9 @@ Workouts, exercises, programs, and personal records you create are stored
 locally on your device using Apple's SwiftData framework. This data is never
 uploaded to any server operated by us or any third party. If you delete the
 app, this data is deleted with it (unless you have an Onus iCloud backup, see
-below, or iCloud device backups enabled at the iOS level).
+below, or iCloud device backups enabled at the iOS level). If Onus can't open
+this data, it sets the files aside on your device instead of erasing them;
+they are deleted along with the app.
 
 Onus also stores a small number of app preferences (e.g. your chosen weight
 unit, appearance setting, and rest-timer defaults) locally using
@@ -28,12 +30,39 @@ unit, appearance setting, and rest-timer defaults) locally using
 available, these preferences are included in your iCloud backup (see below) so
 they can be restored. They are not sent anywhere else.
 
+If you answer the optional training questions (during setup, from Home's
+**Personalize Your Weights** card, or in **Settings → Personalization →
+Training Profile**), Onus stores your answers the same way: your experience, goal, days
+per week, workout length, equipment (and, if you train with dumbbells, your
+heaviest pair), your age range, and, only if you provide them, your sex,
+bodyweight, whether you have an injury or limitation, and recent sets of
+lifts you know. Every question starts with an answer selected, so the age
+range is stored as 18–39 unless you choose another. If you skip the questions
+during setup, nothing is stored. Onus uses your answers on your device only,
+to recommend programs and suggest starting weights. Like your other
+preferences, they're included in your iCloud backup, including any sex or
+bodyweight answer filled in from Apple Health (see HealthKit below), and are
+never sent anywhere else.
+
+Onus stores the date your free trial started in your device's Keychain so
+reinstalling doesn't restart it; it contains no personal information and
+never leaves your device, except in your own encrypted device backups.
+
+## Exports
+
+From **Settings → Data → Import/Export Data** you can export your workout
+history as a CSV file, or programs and workouts as a file to share. When you
+export your workout history or programs, the file goes only where you choose
+to send it. Program files you import are read on your device.
+
 ## Apple Watch Sync
 
 If you use the Onus Watch App, your active workout and program data are
 synced directly between your iPhone and Apple Watch using Apple's
 WatchConnectivity framework. This is a direct, on-device connection between
-your own paired devices — it does not pass through any external server.
+your own paired devices — it does not pass through any external server. The
+Watch keeps a copy of your active programs, and of any workout in progress or
+not yet sent to your iPhone, on the Watch itself.
 
 ## iCloud Backup
 
@@ -60,14 +89,20 @@ With your permission, Onus reads the following from Apple Health:
 
 - Heart rate (to display during a workout)
 - Active energy burned (to display calories burned during a workout)
-- Body mass (used only to estimate calories burned when the Watch doesn't
-  supply a measured value; this estimate is clearly labeled "Estimated" in
-  the app)
-- Biological sex (used only to choose the male or female figure on the muscle
-  map; you can change it in **Settings → Appearance → Body Map**)
+- Body mass (used to estimate calories burned when the Watch doesn't supply a
+  measured value, an estimate clearly labeled "Estimated" in the app, and to
+  pre-fill the bodyweight answer when you open your training profile for the
+  first time)
+- Biological sex (used to choose the male or female figure on the muscle map,
+  which you can change in **Settings → Personalization → Body Map**, and to
+  pre-fill the sex answer when you open your training profile for the first
+  time)
 
-With your permission, Onus writes completed workouts to Apple Health so they
-appear alongside your other activity data.
+The Onus Watch App reads only heart rate and active energy burned.
+
+With your permission, Onus writes completed workouts, with their active
+energy burned, to Apple Health so they appear alongside your other activity
+data.
 
 You can review or revoke Onus's Health access at any time in
 **Settings → Privacy & Security → Health → Onus** on your iPhone. Onus keeps
@@ -80,11 +115,18 @@ shared database.
 ## Notifications
 
 Onus asks for permission to show local notifications so the rest timer can
-alert you with a sound when it ends, even if you've left the app. These are
-local, on-device notifications only — Onus does not use push notifications
-and no notification content is sent to us or anyone else. You can revoke
-this permission at any time in **Settings → Notifications → Onus** on your
-iPhone.
+alert you with a sound when it ends, and so a timed circuit can tell you when
+it pauses, even if you've left the app. These are local, on-device
+notifications only — Onus does not use push notifications and no
+notification content is sent to us or anyone else. You can revoke this
+permission at any time in **Settings → Notifications → Onus** on your iPhone.
+
+## Purchases
+
+Onus is free to try for 14 days, then unlocked with a one-time in-app
+purchase. Purchases and restores are handled entirely by Apple through the
+App Store. Onus never sees your payment details or Apple Account, and only
+checks with the App Store whether the unlock has been purchased.
 
 ## Third-Party Links
 
@@ -102,6 +144,10 @@ These are standard web pages operated by those third parties, subject to
 their own privacy policies, not ours. Onus does not send any of your data to
 these sites beyond the search terms needed to load the page (e.g. an
 exercise name).
+
+The User Guide, this Privacy Policy, and the Support page open from
+**Settings → About** in the same in-app browser. The Privacy Policy link on
+the purchase screen opens this page in Safari.
 
 ## Analytics & Tracking
 

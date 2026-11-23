@@ -27,36 +27,61 @@
   }
 
   /* ---- iOS screenshot Light/Dark tabs ------------------------------- */
-  var iosSlugs = [
-    "01_splash",
-    "02_onboarding_program_selection",
-    "03_onboarding_permission_primer",
-    "04_home",
-    "05_history_empty",
-    "06_progress_empty",
-    "07_programs",
-    "08_program_editor",
-    "09_workouts",
-    "10_workout_editor",
-    "11_workout_editor_add_exercises",
-    "12_workout_editor_configure",
-    "13_settings_top",
-    "14_settings_bottom",
-    "15_active_session_(standard)",
-    "15_active_session_(circuit)",
-    "16_active_session_(standard)_rest_timer",
-    "16_active_session_(circuit)_active_set",
-    "16_active_session_(circuit)_rest_timer",
-    "17_active_session_(standard)_personal_record",
-    "18_active_session_(standard)_completed",
-    "18_active_session_(circuit)_completed",
-    "19_active_session_finish_workout",
-    "20_history_stats",
-    "21_history_sessions",
-    "22_session_summary",
-    "23_session_summary_template_changes",
-    "24_progress_full",
-    "25_paywall",
+  // A label is given only where the filename doesn't read well on its own.
+  var iosShots = [
+    { file: "01_splash" },
+    { file: "02_onboarding_step1_experience", label: "Onboarding: Experience" },
+    { file: "02_onboarding_step2_goal", label: "Onboarding: Goal" },
+    { file: "02_onboarding_step3_schedule", label: "Onboarding: You & Your Schedule" },
+    { file: "02_onboarding_step4_equipment", label: "Onboarding: Equipment" },
+    { file: "02_onboarding_step5_lifts", label: "Onboarding: What You Lift" },
+    {
+      file: "02_onboarding_step6_program_selection",
+      label: "Onboarding: Program Selection",
+    },
+    {
+      file: "02_onboarding_step7_starting_weights",
+      label: "Onboarding: Starting Weights",
+    },
+    { file: "03_onboarding_permission_primer" },
+    { file: "04_home" },
+    { file: "05_history_empty" },
+    { file: "06_progress_empty" },
+    { file: "07_programs" },
+    { file: "08_program_editor" },
+    { file: "09_workouts" },
+    { file: "10_workout_editor" },
+    { file: "11_workout_editor_add_exercises" },
+    { file: "12_workout_editor_configure" },
+    { file: "13_settings_top" },
+    { file: "14_settings_bottom" },
+    { file: "15_active_session_(standard)" },
+    { file: "15_active_session_(circuit)" },
+    { file: "16_active_session_(standard)_rest_timer" },
+    { file: "16_active_session_(circuit)_active_set" },
+    { file: "16_active_session_(circuit)_rest_timer" },
+    { file: "17_active_session_(standard)_personal_record" },
+    { file: "18_active_session_(standard)_completed" },
+    { file: "18_active_session_(circuit)_completed" },
+    { file: "19_active_session_finish_workout" },
+    { file: "20_history_stats" },
+    { file: "21_history_sessions" },
+    { file: "22_session_summary" },
+    {
+      file: "23_suggestions_1_update_template",
+      label: "Suggestions: Update Template",
+    },
+    { file: "23_suggestions_2_home", label: "Suggestions: Home" },
+    {
+      file: "23_suggestions_3_program_editor",
+      label: "Suggestions: Program Editor",
+    },
+    {
+      file: "23_suggestions_4_template_editor",
+      label: "Suggestions: Workout Editor",
+    },
+    { file: "24_progress_full" },
+    { file: "25_paywall" },
   ];
 
   var watchShots = [
@@ -157,12 +182,12 @@
   function renderIosGallery() {
     if (!iosGallery) return;
     iosGallery.innerHTML = "";
-    iosSlugs.forEach(function (slug) {
+    iosShots.forEach(function (shot) {
       iosGallery.appendChild(
         buildShotCard({
-          file: slug,
-          src: "Screenshots/iOS/" + iosVariant + "/" + slug + ".png",
-          label: prettify(slug),
+          file: shot.file,
+          src: "Screenshots/iOS/" + iosVariant + "/" + shot.file + ".png",
+          label: shot.label || prettify(shot.file),
           className: "shot-card",
           altPrefix: "Onus iPhone screenshot — ",
           altSuffix: " (" + iosVariant + " mode)",

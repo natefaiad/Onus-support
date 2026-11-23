@@ -79,6 +79,10 @@ html {
     0 1px 2px rgba(20, 30, 32, 0.04), 0 12px 28px -12px rgba(20, 30, 32, 0.16);
   --shadow-sm: 0 1px 3px rgba(20, 30, 32, 0.08);
   --code-bg: #eef2f3;
+  /* The banner logo has white lettering, so light backgrounds get a black
+     card behind it. */
+  --banner-bg: #000;
+  --banner-padding: clamp(28px, 6vw, 48px) clamp(32px, 8vw, 64px);
 
   --primary-contrast: #ffffff;
   --focus-ring: #0c9699;
@@ -110,6 +114,8 @@ html {
       0 1px 2px rgba(0, 0, 0, 0.3), 0 16px 32px -12px rgba(0, 0, 0, 0.55);
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
     --code-bg: #1b2426;
+    --banner-bg: transparent;
+    --banner-padding: 0;
 
     --primary-contrast: #05191a;
     --focus-ring: #14cbcf;
@@ -131,6 +137,8 @@ html {
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 16px 32px -12px rgba(0, 0, 0, 0.55);
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
   --code-bg: #1b2426;
+  --banner-bg: transparent;
+  --banner-padding: 0;
 
   --primary-contrast: #05191a;
   --focus-ring: #14cbcf;
@@ -359,18 +367,17 @@ summary:focus-visible {
   gap: 20px;
 }
 
-.app-icon {
-  width: 112px;
-  height: 112px;
-  border-radius: 25px;
-  box-shadow: var(--shadow);
-  border: 1px solid var(--border);
+.hero-banner {
+  max-width: 100%;
+  padding: var(--banner-padding);
+  background: var(--banner-bg);
+  border-radius: var(--radius-lg);
 }
-
-.hero h1 {
-  font-size: clamp(2rem, 1.6rem + 1.8vw, 2.9rem);
-  letter-spacing: -0.02em;
-  font-weight: 800;
+.hero-banner img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 .hero .tagline {
@@ -403,20 +410,6 @@ summary:focus-visible {
   justify-content: center;
   gap: 12px;
   margin-top: 12px;
-}
-
-.hero-banner {
-  margin-top: 40px;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
-  background: #000;
-}
-.hero-banner img {
-  width: 100%;
-  height: auto;
-  display: block;
 }
 
 /* ---- Screenshots ---------------------------------------------------------- */
