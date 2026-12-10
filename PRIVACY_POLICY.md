@@ -1,6 +1,6 @@
 # Privacy Policy for Onus
 
-_Last updated: 2026-11-20_
+_Last updated: 2026-12-07_
 
 Onus ("the app") is a workout tracking app for iPhone and Apple Watch. This
 policy describes what data the app accesses and how it is used.
@@ -30,19 +30,21 @@ unit, appearance setting, and rest-timer defaults) locally using
 available, these preferences are included in your iCloud backup (see below) so
 they can be restored. They are not sent anywhere else.
 
-If you answer the optional training questions (during setup, from Home's
-**Personalize Your Weights** card, or in **Settings → Personalization →
-Training Profile**), Onus stores your answers the same way: your experience, goal, days
+If you answer the optional training questions (during setup or from Home's
+**Personalize Your Weights** card) or change an answer in **Settings →
+Training Profile**, Onus stores your answers the same way: your experience, goal, days
 per week, workout length, equipment (and, if you train with dumbbells, your
 heaviest pair), your age range, and, only if you provide them, your sex,
 bodyweight, whether you have an injury or limitation, and recent sets of
 lifts you know. Every question starts with an answer selected, so the age
 range is stored as 18–39 unless you choose another. If you skip the questions
-during setup, nothing is stored. Onus uses your answers on your device only,
-to recommend programs and suggest starting weights. Like your other
-preferences, they're included in your iCloud backup, including any sex or
-bodyweight answer filled in from Apple Health (see HealthKit below), and are
-never sent anywhere else.
+during setup, no answers are stored then. Onus uses your answers on your
+device only, to recommend programs, suggest starting weights, and tune how
+Suggestions progress. Starting weights can also draw on your logged workouts;
+when you apply them, Onus saves the answers and the strength estimates they
+were based on. Like your other preferences, all of this is included in your
+iCloud backup, including any sex or bodyweight answer filled in from Apple
+Health (see HealthKit below), and is never sent anywhere else.
 
 Onus stores the date your free trial started in your device's Keychain so
 reinstalling doesn't restart it; it contains no personal information and
@@ -91,12 +93,12 @@ With your permission, Onus reads the following from Apple Health:
 - Active energy burned (to display calories burned during a workout)
 - Body mass (used to estimate calories burned when the Watch doesn't supply a
   measured value, an estimate clearly labeled "Estimated" in the app, and to
-  pre-fill the bodyweight answer when you open your training profile for the
-  first time)
+  pre-fill the bodyweight answer when you first answer the training questions
+  from Home's **Personalize Your Weights** card)
 - Biological sex (used to choose the male or female figure on the muscle map,
-  which you can change in **Settings → Personalization → Body Map**, and to
-  pre-fill the sex answer when you open your training profile for the first
-  time)
+  which you can change in **Settings → Training Profile → Body Map**, and to
+  pre-fill the sex answer when you first answer the training questions from
+  that card)
 
 The Onus Watch App reads only heart rate and active energy burned.
 

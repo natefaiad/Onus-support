@@ -62,14 +62,24 @@ warm up, keep good form, and adjust any weight that feels too heavy or too
 light after your first session. If you have an injury or health condition,
 check with a doctor before starting.
 
-You can change your answers anytime in **Settings → Personalization →
-Training Profile**, which offers updated weights for your current preloaded program.
-Weights you've changed yourself stay as they are unless you turn on **Also
-Update Weights You've Changed**, and **Keep Current Weights** leaves them all
-as they are. Custom programs are never changed. **Cancel** closes the
-questions without saving, and if you've changed an answer, Onus asks before
-discarding it. If you skipped the questions, Home shows a **Personalize Your
-Weights** card until you've logged a few workouts.
+If you skipped the questions, Home shows a **Personalize Your Weights** card
+until you've logged a few workouts. **Cancel** closes the questions without
+saving, and if you've changed an answer, Onus asks before discarding it.
+
+**Updating your profile and weights.** In **Settings → Training Profile** you
+can change your experience, goal, age range, sex, bodyweight, and injury or
+limitation one at a time; each change saves right away. To get new weights for
+your current preloaded program, tap **Update Weights** there. Onus bases them
+on your workouts from the last 90 days, and on your training profile for lifts
+you haven't logged, and you review every change first. Weights you've changed
+yourself stay as they are unless you turn on **Also Update Weights You've
+Changed**, and **Keep Current Weights** leaves them all as they are. Custom
+programs are never changed.
+
+Onus can also offer to update weights when you make a preloaded program
+current, if you haven't done its workouts in the last 90 days. To stop it
+asking, tap **Don't Ask Again** or turn off **Ask When Program Changes** in
+**Settings → Training Profile**.
 
 **Permissions and your free trial.** The last setup screen explains the two
 permissions Onus asks for next: notifications, so the rest timer can alert
@@ -100,6 +110,8 @@ Home is your launch pad. From here you can:
   a strength block with a conditioning block) without losing track of either.
   Swipe one of them right to **Set as Current**, or left to **Deactivate** it,
   without opening the Workouts tab.
+- Edit a workout in any of these programs: swipe it left and tap **Edit** to
+  open it in the workout editor.
 
 ## Starting a Workout
 
@@ -263,11 +275,16 @@ After a workout, Onus looks at your last few sessions of each exercise and,
 where the pattern is clear, suggests what your next session should start
 from:
 
-- A little more weight once you've hit your reps two sessions in a row.
-- Another rep while you're working up a rep range (see below).
-- Holding steady, or easing off, when the reps aren't coming.
-- A reset after a slide (to about 90% of what you've actually been lifting)
-  or a long plateau.
+- A little more weight once you've hit your reps two sessions in a row, or in
+  most of your recent sessions with a rep short in between.
+- Another rep while you're working up a rep range (see below). When the next
+  weight up is a big jump (10 to 15 lb dumbbells), you build more reps first
+  so you're ready for it.
+- Holding steady, or easing off, when the reps aren't coming. If you've never
+  reached a target, Onus keeps the weight and lowers the reps to what you're
+  doing, as long as that's at least 5.
+- A reset to about 90% after a slide, a long plateau, or heavy sets of 5 reps
+  or fewer that come up a rep short three sessions in a row.
 - One more set for an under-trained muscle that's stalled.
 - **Match what you lift**, when the workout's weights no longer match what
   you've lifted in your last couple of sessions.
@@ -275,9 +292,17 @@ from:
 Suggestions start after you've logged an exercise twice. Each one shows your
 current sets beside the suggested ones (what changes is in teal) and explains
 why, using your own numbers. Tap **Based on N sessions** to see the sessions
-behind it. Reps well past your target earn a bigger jump than one increment.
-Suggested weights always land on your own weight increments, in pounds or
-kilograms.
+behind it. Reps well past your target earn a bigger jump than one step.
+Suggestions come from what you've actually logged, so suggested weights always
+land on weights you load, in pounds or kilograms; your weight increment
+settings only change the ± buttons. Rep targets go up to 20 for weighted
+exercises and 30 for bodyweight.
+
+Suggestions pause for a few sessions after time off, and a workout broken up
+by repeated long breaks gets none until you've trained steadily again. If your
+Training Profile's goal is General Fitness, your age range is 60+, or you've
+noted an injury or limitation, Onus progresses more gently and doesn't nudge
+you for being a rep short here and there.
 
 **Where they appear.**
 
@@ -293,9 +318,10 @@ kilograms.
   [Starting a Workout](#starting-a-workout)).
 
 A dismissed suggestion stays hidden until you've logged two more sessions of
-that exercise, and once you accept one, that exercise waits for your next
-session before suggesting anything else. To turn Suggestions off entirely, go
-to **Settings → Personalization → Suggestions**.
+that exercise. Once you accept one, or change that exercise's sets or rep
+range yourself, it waits for your next session before suggesting anything
+else. To turn Suggestions off entirely, go
+to **Settings → Training Profile → Suggestions**.
 
 **Rep ranges.** To train within a range of reps, open an exercise's ⋯ menu in
 the workout editor and choose **Rep Range…** (e.g. 8–12). Suggestions then
@@ -312,7 +338,7 @@ The **Workouts** tab has two sub-tabs:
   Home. You can also swipe a program right to **Set as Current** (which
   activates it if needed) or left to **Deactivate** it; the current program
   doesn't swipe. Once a program isn't active, swipe it left to **Hide** a
-  preloaded one or **Delete** a custom one. Onus ships with 17 preloaded
+  preloaded one or **Delete** a custom one. Onus ships with 18 preloaded
   programs, from first-time and bodyweight-only programs to dumbbell,
   home-gym, and full-gym splits; you can choose which ones appear in your library from **Settings →
   Data → Preloaded Programs**.
@@ -329,6 +355,13 @@ limitation), Two-Day Express, Bodyweight Basics, Power & Hypertrophy Upper
 Lower, and Total Body Circuit, among others. Each has a short description and
 schedule you can read when choosing one. If you renamed a preloaded program
 yourself, it keeps your name.
+
+**Rest Day Core** is an add-on to run alongside your main program: three short
+core workouts for the days between lifting sessions (Core Stability, Core
+Strength, and a timed Core Circuit), using only your bodyweight and a pair of
+dumbbells. For its holds and carries, the reps are seconds. Onus doesn't
+recommend it as a starting program, so mark it **Active** in the Workouts tab
+to see it on Home and your Apple Watch.
 
 Both programs and workouts are fully editable — reorder exercises and sets,
 pair exercises into supersets, turn a workout into a circuit, adjust targets,
@@ -504,11 +537,11 @@ set up on iPhone and sync to the Watch.
 Onus is tuned to how you train:
 
 - **Appearance** — light, dark, or system.
-- **Profile → Personalization** — your **Training Profile** (change your
-  onboarding answers and update your current program's starting weights; see
-  [Getting Started](#getting-started)), the **Body Map** figure (Male or
-  Female) for the muscle map (until you pick one, Onus follows the sex in
-  Apple Health), and [Suggestions](#suggestions) on or off.
+- **Training Profile** — the **Body Map** figure (Male or Female) for the
+  muscle map (until you pick one, Onus follows the sex in Apple Health),
+  [Suggestions](#suggestions) on or off, **Update Weights** for your current
+  preloaded program, **Ask When Program Changes**, and your training answers
+  (see [Getting Started](#getting-started)).
 - **Exercises** — the Instructions Source for form lookups (YouTube, etc.),
   the [Exercise Library](#exercise-library), and your Custom Exercises.
 - **Weight** — **Unit**: pounds (lb) or kilograms (kg) (switching doesn't
@@ -614,9 +647,9 @@ sets the data aside, and starts over. Your iCloud backups aren't touched.
 
 With permission, Onus reads heart rate and active energy burned for live stats
 and calories, your weight (to estimate calories when the Watch doesn't supply
-a measured value), and your sex (to choose the muscle map's figure). The first
-time you open your training profile from Settings or Home, your weight and sex
-from Health can also fill in those answers. The Apple Watch app reads only
+a measured value), and your sex (to choose the muscle map's figure). If you
+answer the training questions from Home's **Personalize Your Weights** card,
+your weight and sex from Health can also fill in those answers. The Apple Watch app reads only
 heart rate and active energy. Every completed workout is also written to Apple
 Health so it shows up alongside your other activity.
 Workouts tracked with the Apple Watch are saved by the Watch with measured
